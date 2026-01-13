@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: white;
+}
+
+body{
+    background: url(hatterkep.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+
+main{
+    margin: 0 auto;
+    width: 80%;
+    max-width: 1000px;
+    display: grid;
+    grid-template-areas:
+        "header"
+        "nav"
+        "section"
+        "footer";
+    gap: 20px;
+}
+
+header{
+    grid-area: header;
+    text-align: center;
+    background-color: rgba(128,128,128,0.7);
+    height: 150px;
+    padding: 40px;
+}
+
+header h1{
+    font-size: 35px;
+}
+
+nav{
+    grid-area: nav;
+    background-color: rgba(128,128,128,0.7);
+}
+
+nav ol{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    padding: 40px;
+}
+
+nav ol li{
+    list-style: none;
+}
+
+nav ol li a{
+    text-decoration: none;
+}
+
+nav ol li a:hover{
+    background-color: red;
+}
+
+
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+article{
+    background-color: rgba(128,128,128,0.7);
+    padding: 20px;
+}
+
+aside{
+    background-color: rgba(128,128,128,0.7);
+    padding: 20px;
+}
+
+footer{
+    grid-area: footer;
+    text-align: center;
+}
+
+#tablazat{
+    justify-content: center;
+}
